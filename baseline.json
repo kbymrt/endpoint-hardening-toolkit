@@ -1,0 +1,6 @@
+{
+  "SafeBrowsingProtectionLevel": 1,
+  "DisableSafeBrowsingProceedAnyway": 1,
+  "DownloadRestrictions": 4,
+  "HttpsUpgradesEnabled": 1
+}

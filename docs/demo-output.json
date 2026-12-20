@@ -1,0 +1,26 @@
+[
+  {
+    "policy": "DisableSafeBrowsingProceedAnyway",
+    "expected": 1,
+    "observed": 1,
+    "status": "PASS"
+  },
+  {
+    "policy": "DownloadRestrictions",
+    "expected": 4,
+    "observed": 4,
+    "status": "PASS"
+  },
+  {
+    "policy": "HttpsUpgradesEnabled",
+    "expected": 1,
+    "observed": 1,
+    "status": "PASS"
+  },
+  {
+    "policy": "SafeBrowsingProtectionLevel",
+    "expected": 1,
+    "observed": 1,
+    "status": "PASS"
+  }
+]
