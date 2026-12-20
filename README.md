@@ -22,4 +22,4 @@ Baseline is a four-setting illustrative target, not a claim of full CIS complian
 
 [Remediation and rollback procedure](docs/verification.md)
 
-New AI-assisted reconstruction. Python comparison tests are executable; the Windows exporter and browser enforcement have not been tested here.
+New reconstruction. Python comparison tests are executable; the Windows exporter and browser enforcement have not been tested here.
